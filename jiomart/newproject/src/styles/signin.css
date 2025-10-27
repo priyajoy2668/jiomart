@@ -1,0 +1,58 @@
+.box{
+    /* border:  solid black; */
+    border-radius: 25px;
+     height: 500px;
+    box-shadow: 1px 2px 5px;
+    margin-top: 10px;
+    margin-left: 500px;
+    width: 450px;
+}
+
+.box h1{
+    margin-left: 10px;
+    color: black;
+}
+.box input{
+    border: none;
+    border-bottom: 2px solid ;
+    outline: none;
+    
+}
+.box input:active{
+    border: none;
+}
+input::placeholder{
+    font-size: larger;
+}
+.box p{
+    margin-left: 10px;
+}
+.box h6{
+    font-size: 14px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 10px;
+    color: black;
+}
+.box span{
+    color: blue;
+}
+.box span:hover{
+    text-decoration: underline;
+}
+.box button{
+    width: 400px;
+    margin-left: 10px;
+}
+.box .x{
+    width: 10px;
+    background-color: white;
+    outline: none;
+    text-align: center;
+    font-size: 20px;
+    margin-left: 15px;
+    margin-top: 20px;
+}
+.box .x button{
+    outline: none;
+}

@@ -1,0 +1,42 @@
+.boxes {
+  padding: 20px;
+  margin-top: 200px;
+  margin-left: 170px;
+}
+
+.imagess {
+  margin-bottom: 30px;
+}
+
+.imagess h2 {
+  margin-bottom: 15px;
+  font-size: 25px;
+  color: #333;
+  font-weight: bold;
+}
+
+.essentials {
+  display: flex;
+  gap: 30px;              
+  justify-content: flex-start; 
+}
+
+.pooja {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;      
+  text-align: center;       
+}
+
+.pooja img {
+  width: 150px;
+  height: auto;
+  margin-bottom: 8px;
+}
+
+.pooja h3 {
+  font-size: 14px;
+  color: #444;
+  margin: 0;
+  text-transform: capitalize;
+}

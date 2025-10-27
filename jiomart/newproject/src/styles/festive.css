@@ -1,0 +1,92 @@
+.fest img {
+    margin-top: 250px;
+  /* margin-top: 20px; */
+  width: 80%;
+  border-radius: 15px;
+  margin-left: 10%;
+  z-index: -1;
+}
+
+
+.festive-carousel {
+  position: relative;
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.festive-inner {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: calc(100% * (4/3)); 
+  z-index: 1;
+}
+
+.festive-item {
+  flex: 0 0 280px; /* 3 images at a time */
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  /* align-items: center; */
+}
+
+.festive-item img {
+    gap: 0;
+  width: 280px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 10px;
+  z-index: -1;
+
+}
+
+/* Buttons */
+.festive-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 50%;
+  padding: 5px 10px;
+  z-index: 1;
+  overflow: visible;
+  
+}
+.festive-btn.left {
+  left: 10px;
+  color: white;
+  background-color: rgb(56, 113, 246);
+  opacity: 75%;
+  
+}
+.festive-btn.right {
+  right: 10px;
+  color: white;
+  background-color: rgb(56, 113, 246);
+  opacity: 75%;
+}
+
+/* Dots */
+.festive-dots {
+  text-align: center;
+  margin-top: 10px;
+  color: rgb(36, 77, 181);
+}
+.festive-dots .dot {
+  height: 10px;
+  width: 10px;
+  margin: 0 4px;
+  background-color:rgb(91, 91, 232);
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+.festive-dots .dot.active {
+  background-color: blue;
+}
+
+

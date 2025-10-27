@@ -1,0 +1,31 @@
+.emptycart{
+    margin-left: 650px;
+    text-align: center;
+}
+.emptycart h3{
+    color: black;
+    font-weight: bolder;
+}
+.emptycart p{
+    color: grey;
+    font-weight: bolder;
+}
+.emptycart span{
+    color: blue;
+    cursor: pointer;
+}
+.cart-box h1{
+    margin-left: 170px;
+    color: black;
+    text-transform: capitalize;
+    margin-top: 80px;
+    font-size: 25px;
+}
+
+
+
+
+.gross h3{
+    margin-top: 250px;
+    margin-left: 170px;
+}

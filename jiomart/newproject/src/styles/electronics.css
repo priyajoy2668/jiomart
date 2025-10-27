@@ -1,0 +1,84 @@
+.main {
+    margin-top: 230px;
+    /* margin-left: 180px; */
+    width: 100vw;
+    background-color: rgb(204, 251, 251);
+    height: 380px;
+    
+}
+.image_row {
+    
+  display: flex;          
+  gap: 20px;              
+  align-items: center;    
+    margin-left: 180px;
+
+}
+.list h2{
+    margin-left: 180px;
+    color: brown;
+    text-transform: capitalize;
+}
+.image img
+{
+    width: 200px;
+    border-radius: 25px;
+}
+.image{
+    border-radius: 50px;
+    background-color: white;
+    
+}
+
+.image {
+  width: 220px;               
+  border: 1px solid #ddd;   
+  border-radius: 10px;       
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+  display: flex;
+  flex-direction: column;     
+  align-items: center;        
+  text-align: left;           
+  background: #fff;
+}
+
+/* Image styling */
+.image img {
+  width: 150px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+/* Title styling */
+.image h3 {
+  font-size: 14px;
+  font-weight: normal;
+  margin: 5px 0;
+  align-self: flex-start;     
+}
+
+/* Current price */
+.image h3:nth-of-type(2) {
+  color: black;
+  font-weight: bold;
+}
+
+.price-row {
+  display: flex;
+  gap: 10px;         
+  align-self: flex-start;
+}
+
+.price-row h4 {
+  color: gray;
+  text-decoration: line-through;
+  font-size: 13px;
+  margin: 0;
+}
+
+.price-row span {
+  color: red;
+  font-weight: bold;
+  font-size: 13px;
+}

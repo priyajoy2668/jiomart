@@ -1,0 +1,18 @@
+.iphone{
+    margin-top: 200px;
+    margin-left: 180px;
+
+}
+.iphone img{
+    width: 1100px;
+    height: 200px;
+}
+
+.fashion {
+    margin-top: 200px;
+    margin-left: 180px;
+}
+.fashion h2{
+    color: black;
+    text-transform: capitalize;
+}
